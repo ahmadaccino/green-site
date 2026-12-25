@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wandertrex — Travel Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Monsieur+La+Doulaise&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-cream: #fffef5;   /* page background + text on photos */
+      --color-forest: #355933;  /* headings + body copy */
+      --color-pine: #273022;    /* dark button fill */
+      --font-sans: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+      --font-script: "Monsieur La Doulaise", cursive;
+    }
+  </style>
+  <style>
+    /* Swash capitals sit inline with the sans word but have line-height 0,
+       so their tall flourishes don't push the line box around. */
+    .swash {
+      font-family: "Monsieur La Doulaise", cursive;
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 0;
+    }
+  </style>
+</head>
+
+<body class="overflow-x-clip bg-cream font-sans text-forest antialiased selection:bg-forest selection:text-cream">
+
+  <!-- ============================== HERO ============================== -->
+  <header id="top" class="relative isolate h-[max(100svh,62.5vw)] min-h-[640px] overflow-hidden bg-[#2a3627] text-cream">
+    <img
+      src="https://images.unsplash.com/photo-1529899788567-af6f475f1416?auto=format&fit=crop&w=2400&q=80"
+      alt="Swan pedal boat on a lake in front of a forest"
+      class="absolute inset-0 -z-10 size-full origin-[31%_100%] scale-[1.6] object-cover object-bottom"
+    />
+    <!-- grade the photo into the design's dark moss greens -->
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,#5d634b_0%,#8a855c_30%,#9a9262_55%,#8a8660_62%,#6e6e59_68%,#6b6b56_100%)] mix-blend-multiply"></div>
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(26,34,24,.45),transparent_28%,transparent_72%,rgba(26,34,24,.3))]"></div>
+
+    <nav class="grid grid-cols-[1fr_auto_1fr] items-center px-5 pt-8 md:px-10 md:pt-[50px]">
+      <ul class="hidden items-center gap-[17px] text-[15px] lg:flex">
+        <li><a href="#top" class="text-cream">Home</a></li>
+        <li><a href="#about" class="text-cream/55 transition-colors hover:text-cream">About Us</a></li>
+        <li><a href="#destinations" class="text-cream/55 transition-colors hover:text-cream">Destinations</a></li>
+        <li><a href="#destinations" class="text-cream/55 transition-colors hover:text-cream">Packages</a></li>
+        <li><a href="#testimonials" class="text-cream/55 transition-colors hover:text-cream">Travel Tips</a></li>
+      </ul>
+      <a href="#top" class="col-start-1 justify-self-start text-[20px] tracking-[-.01em] md:text-[23px] lg:col-start-2 lg:justify-self-center">Wandertrex</a>
+      <div class="col-start-3 flex items-center gap-[18px] justify-self-end text-[15px]">
+        <a href="#contact" class="hidden transition-opacity hover:opacity-70 sm:block">Contact Us</a>
+        <a href="#" class="grid h-[31px] place-items-center rounded-full border border-cream/90 px-[25px] transition-colors hover:bg-cream hover:text-pine">Log In</a>
+      </div>
+    </nav>
+
+    <div class="absolute inset-0 flex items-center justify-center px-5 pb-6">
+      <div class="relative text-[max(52px,6.67vw)] leading-none">
+        <span class="absolute right-full top-[.59em] mr-[.2em] hidden h-px w-[1.83em] bg-linear-to-r from-cream/0 to-cream/55 md:block"></span>
+        <h1 class="whitespace-nowrap italic tracking-[-.03em]"><span class="swash -mr-[.24em] text-[1.5em]">A</span>reumdaum</h1>
+        <span class="absolute left-full top-[.59em] ml-[.3em] hidden h-px w-[1.78em] bg-linear-to-l from-cream/0 to-cream/55 md:block"></span>
+      </div>
+    </div>
+
+    <div class="absolute inset-x-0 bottom-0">
+      <div class="grid grid-cols-2 items-center gap-x-6 gap-y-4 px-5 pb-8 md:grid-cols-[1fr_auto_1fr] md:px-10 md:pb-[50px]">
+        <span class="text-[19px] md:text-[23px]">2024</span>
+        <p class="order-first col-span-2 max-w-[680px] text-center text-[14px] leading-[21px] md:order-none md:col-span-1 md:text-[17px] md:leading-[25px]">
+          where you’ll uncover hidden gems and breathtaking vistas at every turn. From secluded paradises to inspiring landscapes, let us guide you to the undiscovered beauty of the world
+        </p>
+        <span lang="ko" class="justify-self-end text-[19px] font-light md:text-[22px]">수성못</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== ABOUT ============================== -->
+    <section id="about" class="px-5 pb-24 pt-28 md:px-10 lg:pb-[160px] lg:pt-[max(200px,27vw)]">
+      <p class="text-[max(26px,calc(3.68vw-3px))] leading-[1.19]">
+        <span class="lg:block lg:whitespace-nowrap"><span class="swash ml-[.68em] mr-[.32em] align-[-.06em] text-[1.9em]">W</span>e’re explorers, discoverers, and curators of the unseen.</span>
+        <span class="lg:block lg:whitespace-nowrap">From majestic peaks to hidden coves, we’re dedicated to</span>
+        <span class="lg:block lg:whitespace-nowrap">delivering remarkable travel experiences to our customers.</span>
+      </p>
+
+      <div class="mt-8 flex flex-col gap-6 text-[16px] leading-[24px] md:flex-row md:items-end md:gap-9 md:text-[17px] md:leading-[25px] lg:mt-[29px]">
+        <p class="md:w-[360px]">We’re explorers, discoverers, and curators of the unseen. From majestic peaks to hidden coves, we’re dedicated to delivering remarkable and immersive travel experiences to our customers</p>
+        <p class="md:w-[324px]">With our expert guidance, every journey with Wandertrex becomes an unforgettable odyssey, promising moments that reshape how you view the world</p>
+        <a href="#destinations" class="group inline-flex items-center gap-[10px] self-start text-[17px] font-semibold leading-[25px] md:ml-auto md:self-auto lg:mr-[10px]">
+          Read More
+          <svg viewBox="0 0 6 10" class="h-[9px] w-[5px] transition-transform group-hover:translate-x-0.5" aria-hidden="true"><path d="M0 0l6 5-6 5z" fill="currentColor" /></svg>
+        </a>
+      </div>
+
+      <figure class="mt-12 overflow-hidden lg:mt-[52px]">
+        <img
+          src="https://images.unsplash.com/photo-1724568013508-86bb485dfeb3?auto=format&fit=crop&w=2000&q=80"
+          alt="Woljeonggyo, a covered bridge with red columns and a tiled roof, Gyeongju"
+          loading="lazy"
+          class="aspect-[4/3] w-full object-cover md:aspect-[1360/420]"
+        />
+      </figure>
+    </section>
+
+    <!-- ============================== DESTINATION ============================== -->
+    <section id="destinations" class="overflow-hidden pb-[33px] pt-16 lg:pt-[107px]">
+      <div class="px-5 md:px-10">
+        <h2 class="relative text-[max(44px,10vw)] leading-none tracking-[-.025em] lg:whitespace-nowrap">
+          <span class="swash ml-[.35em] align-[.07em] text-[1.56em]">J</span>eju Coastal Escape
+        </h2>
+      </div>
+
+      <div class="relative z-10 mt-10 flex flex-col gap-6 lg:-mt-[2.3vw] lg:grid lg:grid-cols-[1fr_41.67vw_1fr] lg:gap-[6px]">
+        <!-- left: copy + thumbnails running off the left edge -->
+        <div class="flex min-w-0 flex-col justify-end gap-6">
+          <p class="px-5 text-[16px] leading-[24px] md:px-10 lg:pr-6 lg:text-[17px] lg:leading-[25px]">
+            its breathtaking landscapes, vibrant culture, and volcanic terrain, Jeju offers travelers an unparalleled blend of adventure and relaxation
+          </p>
+          <div class="hidden h-[13.9vw] flex-row-reverse gap-[6px] lg:flex">
+            <img src="https://images.unsplash.com/photo-1764147385070-d0d45dfab547?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[11.8vw] shrink-0 object-cover" />
+            <img src="https://images.unsplash.com/photo-1636625093308-e29128dbbc08?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[11.8vw] shrink-0 object-cover" />
+            <img src="https://images.unsplash.com/photo-1615472768508-9db82090f4c6?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[11.8vw] shrink-0 object-cover" />
+            <img src="https://images.unsplash.com/photo-1562680829-7927493f7a50?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[11.8vw] shrink-0 object-cover" />
+          </div>
+        </div>
+
+        <!-- centre: featured package card -->
+        <article class="relative mx-5 aspect-[600/650] overflow-hidden md:mx-10 lg:mx-0">
+          <img
+            src="https://images.unsplash.com/photo-1590430738596-0f3d452ff356?auto=format&fit=crop&w=1200&q=80"
+            alt="Hikers climbing wooden steps up a grassy oreum in Jeju"
+            loading="lazy"
+            class="absolute inset-0 size-full object-cover"
+          />
+          <div class="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/50 to-transparent"></div>
+          <div class="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4 text-cream md:inset-x-[33px] md:bottom-[33px]">
+            <div>
+              <p class="text-[32px] leading-none tracking-[-.02em] md:text-[40px]">₩300,000</p>
+              <p class="mt-[10px] text-[13px]">5 day, 6 night / Person</p>
+            </div>
+            <a href="#" class="grid h-[35px] shrink-0 place-items-center rounded-full border border-cream/80 bg-[#2b2e22]/40 px-6 text-[15px] backdrop-blur-sm transition-colors hover:bg-cream hover:text-pine">Get your ticket</a>
+          </div>
+        </article>
+
+        <!-- right: tags + thumbnails running off the right edge -->
+        <div class="flex min-w-0 flex-col justify-end gap-6">
+          <ul class="flex flex-wrap gap-[5px] px-5 text-[13px] md:px-10 lg:justify-end">
+            <li class="grid h-8 place-items-center rounded-full border border-forest px-[21px]">Mountain</li>
+            <li class="grid h-8 place-items-center rounded-full border border-forest px-[21px]">Island</li>
+            <li class="grid h-8 place-items-center rounded-full border border-forest px-[21px]">Adventure</li>
+          </ul>
+          <div class="flex h-[200px] gap-[6px] overflow-x-auto px-5 [scrollbar-width:none] md:px-10 lg:h-[13.9vw] lg:overflow-visible lg:px-0">
+            <img src="https://images.unsplash.com/photo-1726905064646-e61b5b68e5aa?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[170px] shrink-0 object-cover lg:w-[11.8vw]" />
+            <img src="https://images.unsplash.com/photo-1762732526878-3dd89d99c904?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[170px] shrink-0 object-cover lg:w-[11.8vw]" />
+            <img src="https://images.unsplash.com/photo-1662512319686-337000652291?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[170px] shrink-0 object-cover lg:w-[11.8vw]" />
+            <img src="https://images.unsplash.com/photo-1667971286513-029a6afed4d5?auto=format&fit=crop&w=400&h=470&q=75" alt="" loading="lazy" class="h-full w-[170px] shrink-0 object-cover lg:w-[11.8vw]" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TESTIMONIALS ============================== -->
+    <section id="testimonials" class="overflow-hidden pb-20 pt-28 lg:pb-[76px] lg:pt-[260px]">
+      <div class="px-5 md:px-10">
+        <div class="flex items-center justify-between gap-6">
+          <h2 class="text-[max(30px,3.47vw)] leading-none">
+            <span class="swash ml-[.08em] mr-[.38em] align-[-.06em] text-[1.9em]">W</span>hat they’re saying about us
+          </h2>
+          <a href="#" class="group inline-flex shrink-0 items-center gap-[10px] text-[17px] font-semibold lg:mr-[10px]">
+            See All
+            <svg viewBox="0 0 6 10" class="h-[9px] w-[5px] transition-transform group-hover:translate-x-0.5" aria-hidden="true"><path d="M0 0l6 5-6 5z" fill="currentColor" /></svg>
+          </a>
+        </div>
+
+        <div class="mt-12 flex snap-x snap-mandatory gap-[70px] overflow-x-auto [scrollbar-width:none] lg:mt-[78px] lg:overflow-visible">
+          <figure class="flex w-[85vw] shrink-0 snap-start flex-col sm:w-[530px]">
+            <blockquote class="text-[24px] leading-[31px] md:text-[31px] md:leading-[38px]">“My unforgettable journey with Wandertrex exceeded all expectations! As a busy architect, I rarely have time to plan trips, but Wandertrex took care of everything”</blockquote>
+            <figcaption class="mt-auto flex items-center gap-5 pt-[53px]">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&h=160&q=75" alt="Sarah Park" loading="lazy" class="size-20 shrink-0 rounded-full object-cover" />
+              <div>
+                <p class="text-[26px] leading-8"><span class="swash mr-[.35em] text-[1.3em] text-forest/75">S</span>arah Park</p>
+                <p class="mt-1 text-[17px] leading-[22px] text-forest/80">Architect</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="flex w-[85vw] shrink-0 snap-start flex-col sm:w-[530px]">
+            <blockquote class="text-[24px] leading-[31px] md:text-[31px] md:leading-[38px]">“Exploring the rugged trails of Seoraksan National Park was a dream come true. The breathtaking views of towering peaks and lush forests were simply mesmerizing.”</blockquote>
+            <figcaption class="mt-auto flex items-center gap-5 pt-[53px]">
+              <img src="https://images.unsplash.com/photo-1624091844772-554661d10173?auto=format&fit=crop&w=160&h=160&q=75" alt="Minnie Lee" loading="lazy" class="size-20 shrink-0 rounded-full object-cover" />
+              <div>
+                <p class="text-[26px] leading-8"><span class="swash -mr-[.3em] text-[1.3em] text-forest/75">M</span>innie Lee</p>
+                <p class="mt-1 text-[17px] leading-[22px] text-forest/80">Environmentalist</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="flex w-[85vw] shrink-0 snap-start flex-col sm:w-[530px]">
+            <blockquote class="text-[24px] leading-[31px] md:text-[31px] md:leading-[38px]">“my trip with Wandertrex was a culinary delight, from savoring traditional Korean barbecue in Seoul to indulging in fresh seafood on the shores of Busan.”</blockquote>
+            <figcaption class="mt-auto flex items-center gap-5 pt-[53px]">
+              <img src="https://images.unsplash.com/photo-1645002124895-009a4c3ea3af?auto=format&fit=crop&w=160&h=160&q=75" alt="Alex Kim" loading="lazy" class="size-20 shrink-0 rounded-full object-cover" />
+              <div>
+                <p class="text-[26px] leading-8"><span class="swash mr-[.09em] text-[1.3em] text-forest/75">A</span>lex Kim</p>
+                <p class="mt-1 text-[17px] leading-[22px] text-forest/80">Food Vlogger</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="flex w-[85vw] shrink-0 snap-start flex-col sm:w-[530px]">
+            <blockquote class="text-[24px] leading-[31px] md:text-[31px] md:leading-[38px]">“Watching the sunrise from Seongsan Ilchulbong was the highlight of our year. Every ferry, transfer and hanok stay was arranged perfectly.”</blockquote>
+            <figcaption class="mt-auto flex items-center gap-5 pt-[53px]">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&h=160&q=75" alt="Jisoo Han" loading="lazy" class="size-20 shrink-0 rounded-full object-cover" />
+              <div>
+                <p class="text-[26px] leading-8"><span class="swash -mr-[.05em] text-[1.3em] text-forest/75">J</span>isoo Han</p>
+                <p class="mt-1 text-[17px] leading-[22px] text-forest/80">Photographer</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== CTA + FOOTER ============================== -->
+  <section id="contact" class="relative isolate flex min-h-[max(760px,62.5vw)] flex-col overflow-hidden bg-[#46574a] text-cream">
+    <img
+      src="https://images.unsplash.com/photo-1761530219034-b66fb6d3d897?auto=format&fit=crop&w=2000&q=80"
+      alt="Green field with low houses and the sea beyond, Jeju"
+      loading="lazy"
+      class="absolute inset-0 -z-10 size-full object-cover object-top saturate-[.7]"
+    />
+    <!-- teal sky, olive field -->
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,#6f8a7c_0%,#6f8a7c_36%,#a9b8a8_46%,#dfe6da_60%,#e6ece2_75%,#c8ccc0_100%)] mix-blend-multiply"></div>
+    <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(0deg,rgba(24,30,18,.6),transparent_42%)]"></div>
+
+    <div class="px-5 pt-32 text-center md:px-10 lg:pt-[12.2vw]">
+      <h2 class="text-[max(40px,6.6vw)] leading-none tracking-[-.01em]">
+        <span class="swash -mr-[.21em] text-[1.8em]">R</span>eady for adventure ?
+      </h2>
+      <p class="mx-auto mt-8 max-w-[770px] text-[16px] leading-[24px] md:text-[17px] md:leading-[25px] lg:mt-[49px]">
+        Experience the magic of South Korea with our spectacular discounts on guided tours, accommodations, and activities. Start planning your adventure today and save big!
+      </p>
+      <a href="#" class="mt-6 inline-grid h-10 place-items-center rounded-full border border-cream/80 bg-pine/85 px-6 text-[18px] transition-colors hover:bg-cream hover:text-pine">Get it now</a>
+    </div>
+
+    <footer class="mt-auto px-5 pb-6 pt-24 md:px-10 lg:pb-[21px]">
+      <div class="flex justify-center">
+        <div class="relative text-[max(48px,6.46vw)] leading-none">
+          <span class="absolute right-full top-[.59em] mr-[.44em] hidden h-px w-[1.73em] bg-linear-to-r from-cream/0 to-cream/55 md:block"></span>
+          <p class="italic"><span class="swash mr-[.26em] align-[-.05em] text-[1.6em]">W</span>andertrex</p>
+          <span class="absolute left-full top-[.59em] ml-[.26em] hidden h-px w-[1.7em] bg-linear-to-l from-cream/0 to-cream/55 md:block"></span>
+        </div>
+      </div>
+
+      <div class="mt-16 flex flex-col items-center gap-5 text-[15px] md:grid md:grid-cols-[1fr_auto_1fr] lg:mt-[83px]">
+        <p class="md:justify-self-start">©Wandertrex, Inc. All Rights Reserved.</p>
+        <nav class="flex flex-wrap justify-center gap-x-[25px] gap-y-2">
+          <a href="#" class="transition-opacity hover:opacity-70">Privacy Policy</a>
+          <a href="#" class="transition-opacity hover:opacity-70">Legal Disclaimer</a>
+          <a href="#" class="transition-opacity hover:opacity-70">Cookie Policy</a>
+        </nav>
+        <div class="flex items-center gap-5 md:justify-self-end">
+          <a href="#" aria-label="Facebook" class="transition-opacity hover:opacity-70">
+            <svg viewBox="0 0 24 24" class="size-5" aria-hidden="true"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h8.6v-7.7H10v-3h2.6V9.1c0-2.6 1.6-4 3.9-4 1.1 0 2 .1 2.3.1v2.7h-1.6c-1.3 0-1.5.6-1.5 1.5v1.9h3l-.4 3h-2.6V22H20a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" /></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="transition-opacity hover:opacity-70">
+            <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none" /></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="transition-opacity hover:opacity-70">
+            <svg viewBox="0 0 24 24" class="size-5" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" /></svg>
+          </a>
+          <a href="#" aria-label="X" class="transition-opacity hover:opacity-70">
+            <svg viewBox="0 0 24 24" class="size-5" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+</body>
+</html>
